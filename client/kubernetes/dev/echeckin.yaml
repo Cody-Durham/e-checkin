@@ -1,0 +1,94 @@
+# kubectl autoscale deployment echeckin-parent-app --cpu-percent=70 --min=1 --max=5 -n echeckin
+apiVersion: v1
+kind: Namespace
+metadata:
+  labels:
+    name: echeckin
+  name: echeckin
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: echeckin-parent-app
+  labels:
+    app: echeckin-parent-app
+  namespace: echeckin
+spec:
+  replicas: 0
+  selector:
+    matchLabels:
+      app: echeckin-parent-app
+  template:
+    metadata:
+      labels:
+        app: echeckin-parent-app
+    spec:
+      containers:
+        - image: 152476864589.dkr.ecr.us-east-2.amazonaws.com/echeckin-parent-app:1.0.6.7
+        # - image: 152476864589.dkr.ecr.us-east-2.amazonaws.com/echeckin-parent-app:1.0.6.7
+          imagePullPolicy: Always
+          name: echeckin-parent-app
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "100m"
+            limits:
+              memory: "256Mi"
+              cpu: "200m"
+          ports:
+            - containerPort: 8080
+              protocol: TCP
+---
+# apiVersion: v1
+# kind: Service
+# metadata:
+#   name: echeckin-parent-svc
+#   namespace: echeckin
+# spec:
+#   selector:
+#     app: echeckin-parent-app
+#   type: LoadBalancer
+#   ports:
+#     -  protocol: TCP
+#        port: 80
+#        targetPort: 8080
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: echeckin-parent-svc
+  namespace: echeckin
+  annotations:
+    # Note that the backend talks over HTTP.
+    service.beta.kubernetes.io/aws-load-balancer-backend-protocol: http
+    # TODO: Fill in with the ARN of your certificate.
+    # service.beta.kubernetes.io/aws-load-balancer-ssl-cert: arn:aws:acm:us-east-2:152476864589:certificate/d321a071-bf73-4934-b090-b11dbb827a77
+    # service.beta.kubernetes.io/aws-load-balancer-ssl-cert: arn:aws:acm:us-east-2:152476864589:certificate/f1e2cb72-166c-489a-899f-5967b35f16e7
+    service.beta.kubernetes.io/aws-load-balancer-ssl-cert: arn:aws:acm:us-east-2:152476864589:certificate/df34384a-9fce-41b3-907e-1f2c3df7bcfb
+    # Only run SSL on the port named "https" below.
+    service.beta.kubernetes.io/aws-load-balancer-ssl-ports: "https"
+spec:
+  selector:
+    app: echeckin-parent-app
+  ports:
+#    - name: http
+#      port: 80
+#      targetPort: 8080
+    - name: https
+      port: 443
+      targetPort: 8080
+  type: LoadBalancer
+---
+apiVersion: autoscaling/v1
+kind: HorizontalPodAutoscaler
+metadata:
+  name: echeckin-parent-app
+  namespace: echeckin
+spec:
+  maxReplicas: 1
+  minReplicas: 1
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: echeckin-parent-app
+  targetCPUUtilizationPercentage: 70

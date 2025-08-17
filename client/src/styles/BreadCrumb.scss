@@ -1,0 +1,18 @@
+@import "global/Colors";
+
+.bc-location {
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(90deg, $breadcrumb, white);
+  display: flex;
+  align-items: center;
+  padding: .6em 0 0 0;
+
+  & h6 {
+    padding-left: 10px;
+    font-weight: 550;
+    font-size: 20px;
+  }
+}
+
+

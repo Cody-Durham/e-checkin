@@ -1,0 +1,18 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.msb-button {
+  width: 59%;
+  @include shadow();
+  @include borderRadius(25px);
+  transition: 0.1s ease;
+
+  &:hover {
+    transform: scale(1.015);
+    background: $information-hover;
+  }
+}
+.school-bucks {
+  font-weight: 550;
+  color: $dk-blue
+}

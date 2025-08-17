@@ -1,0 +1,122 @@
+@import "../global/Colors";
+@import "../global/globalMixins";
+
+.address-container {
+  border: 2px solid $grey3;
+  @include borderRadius(15px);
+  margin: 50px auto;
+  padding: 20px 20px;
+  background: $grey1;
+  width: 90%;
+
+  .title-container {
+    display: flex;
+    justify-content: space-between;
+    div button:focus {
+      outline: 1px solid transparent;
+    }
+  }
+
+  .primary-copy {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+
+
+.address-input-container {
+  margin-bottom: 20px;
+  display: flex;
+
+  .address-input {
+    margin-right: 20px;
+  }
+}
+
+  .firstRow-container {
+    display: flex;
+    margin-bottom: 20px;
+    
+    .input-container {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-right: 20px;
+  
+      .lower-label {
+        font-size: .9em;
+        padding-left: 5px;
+      }
+      .input {
+          border: 2px solid $grey2;
+          width: 100%;
+        }
+      }
+    }
+
+    .secondRow-container {
+      display: flex;
+      align-items: flex-start;
+      
+      .input-container {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-right: 20px;
+    
+        .lower-label {
+          font-size: .9em;
+          padding-left: 5px;
+        }
+        .input {
+            border: 2px solid $grey2;
+            width: 100%;
+          }
+        }
+      }
+  }// end of second row container
+
+  .upload-container {
+    margin: 30px 0;
+
+    .upload-directions {
+      font-weight: bold;
+      margin-left: 15px;
+    }
+  } // end of "UPLOAD" container
+
+  .action-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lower-label {
+    font-size: .9em;
+    padding-left: 5px;
+  }
+  .input {
+    border: 2px solid $grey2
+  }
+  .select-menu {
+    color: $grey3;
+    font-weight: 400;
+    margin-right: 30px;
+    height: 29px;
+}// end of primary address container
+
+
+/////////////////////////////////////
+// media queries
+/////////////////////////////////////
+@media only screen and (max-width: 630px) {
+  .address-container {
+    width: 100%;
+    padding-left: 5px;
+    padding-right: 5px;
+
+    .primary-copy {
+      font-size: 1.3em;
+    }
+  }
+}
+// end of media query

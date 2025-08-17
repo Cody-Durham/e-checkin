@@ -1,0 +1,61 @@
+@import "./global/Colors";
+@import "./global/globalMixins";
+
+.title-bar-button {
+    @include borderRadius();
+    @include shadow();
+    background-color: $information;
+    font-size: 0.875em;
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    transition: 0.2s ease;
+    color: white;
+    margin: 2px 2px;
+}
+
+.button-container {
+    height: 5px; // this is the container that the button is sitting inside of.  Controls movement & where <P> below starts (top / bottom)
+    display: flex;
+    margin: 0 10px;
+    position: relative;
+    bottom: 31px;
+}
+
+.title-bar-button:hover {
+    -ms-transform: scale(1.009);
+    -webkit-transform: scale(1.009);
+    background-color: $information-hover;
+    font-weight: 500;
+    transform: scale(1.009);
+    transition: 0.1s ease;
+}
+
+.title-bar-button:active {
+    -ms-transform: scale(1);
+    -webkit-transform: scale(1);
+    background-color: $information-hover;
+    color: $grey1;
+    font-weight: normal;
+    transform: scale(1);
+    transition: 0.01s ease;
+}
+
+/////////////////////////////
+// media queries
+/////////////////////////////
+@media only screen and (max-width: 1040px) {
+    .button-container {
+        width: 100px;
+        position: relative;
+        bottom: -10px;
+        padding-bottom: 30px;
+    }
+}
+@media only screen and (max-width: 630px) {
+    .button-container {
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+    }
+}

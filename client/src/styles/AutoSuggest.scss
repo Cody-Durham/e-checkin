@@ -1,0 +1,64 @@
+/* Auto Suggest */
+.auto-suggest-input {
+        border-radius: 7px;
+        border-style: solid;
+        min-width: 440px;
+}
+.auto-suggest-contain {
+    border: 2px solid #a9a9a9;
+    border-radius: 10px;
+    width: 440px;
+    position: relative;
+    top: 0;
+    left: 88px;
+    overflow-x: hidden;
+    background: #ffffff;
+    z-index: 998;
+    max-height: 140px;
+    filter: drop-shadow(#666666 0.25rem 0.25rem 0.25rem);
+    ul {
+        text-align: left;
+        list-style-type: none;
+        .names {
+            border-radius: 10px;
+            margin-left: -10 px;
+            .single {
+                text-align: left;
+            }
+            button {
+                margin: 2px 0 2px 5px
+            }
+        }
+    }
+}
+.auto-suggest {
+    button {
+        text-align: left;
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+span.deleteicon {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+span.deleteicon span {
+    position: absolute;
+    display: block;
+    right: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    color: #fff;
+    background-color: #ccc;
+    font: 15px monospace;
+    text-align: center;
+    cursor: pointer;
+}
+span.deleteicon input {
+    padding-right: 18px;
+    box-sizing: border-box;
+}

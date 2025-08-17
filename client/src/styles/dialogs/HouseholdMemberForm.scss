@@ -1,0 +1,30 @@
+@import "../global/Colors";
+@import "../global/globalMixins";
+@import "../global/globalStyles";
+
+
+//////////////////////////////////////////////////////
+// phone input container
+.phone-input-container  {
+  //border: 5px solid greenyellow;
+  display: flex;
+  justify-content: space-between;
+}
+
+//////////////////////////////////////////////////////
+// email input container
+.email-input-container {
+  //border: 5px solid greenyellow;
+  display: flex;
+  justify-content: space-between;
+}
+
+/////////////////////////
+// media queries
+/////////////////////////
+@media only screen and (max-width: 900px) {
+  .phone-input-container {
+    //border: 4px solid hotpink;
+    flex-direction: column;
+  }
+}

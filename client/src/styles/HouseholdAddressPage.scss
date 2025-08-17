@@ -1,0 +1,142 @@
+@import "./global/Colors";
+@import "./global/globalMixins";
+@import "./global/globalStyles";
+
+//.hidden {
+//  //border: 2px solid red;
+//  display: none;
+//}
+//.not-hidden {
+//  display: flex;
+//  justify-content: center;
+//}
+
+
+
+///////////////////////////////////////////////
+// media queries
+///////////////////////////////////////////////
+// PRIMARY HOUSEHOLD ADDRESS TABLE
+@media only screen and (max-width: 870px) {
+  #primaryHouseholdAddress thead,
+  #primaryHouseholdAddress tbody,
+  #primaryHouseholdAddress th,
+  #primaryHouseholdAddress td,
+  #primaryHouseholdAddress tr {
+    display: block;
+  }
+  #primaryHouseholdAddress thead tr {
+    display: none;
+    position: absolute;
+    top: -9999;
+    left: -9999;
+  }
+  #primaryHouseholdAddress tr:nth-child(odd) {
+    background: $grey1;
+  }
+  #primaryHouseholdAddress td {
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    height: 45px;
+    position: relative;
+    padding-left: 50%;
+    font-size: 0.85em;
+  }
+  #primaryHouseholdAddress td:before {
+    position: absolute;
+    left: 20px;
+    font-size: 1.1em;
+    font-weight: 600;
+  }
+  #primaryHouseholdAddress td:nth-of-type(1):before {
+    content: "Update";
+  }
+  #primaryHouseholdAddress td:nth-of-type(2):before {
+    content: "Address Line 1";
+  }
+  #primaryHouseholdAddress td:nth-of-type(3):before {
+    content: "Address Line 2";
+  }
+  #primaryHouseholdAddress td:nth-of-type(4):before {
+    content: "City";
+  }
+  #primaryHouseholdAddress td:nth-of-type(5):before {
+    content: "State";
+  }
+  #primaryHouseholdAddress td:nth-of-type(6):before {
+    content: "Zip";
+  }
+  #primaryHouseholdAddress td:nth-of-type(7):before {
+    content: "Phone";
+  }
+  #primaryHouseholdAddress td:nth-of-type(8):before {
+    content: "Parent/Guardian Resolvable?";
+  }
+  #primaryHouseholdAddress td:nth-of-type(9):before {
+    content: "Medication Information?";
+  }
+  #primaryHouseholdAddress td:nth-of-type(10):before {
+    content: "Flagged?";
+  }
+  // } // end of address table container
+
+  ////////////////////////////////////////////////////////////////////////////////
+  // PENDING ADDRESS CHANGE
+
+  #pendingHouseholdAddress thead,
+  #pendingHouseholdAddress tbody,
+  #pendingHouseholdAddress th,
+  #pendingHouseholdAddress td,
+  #pendingHouseholdAddress tr {
+    display: block;
+  }
+  #pendingHouseholdAddress thead tr {
+    display: none;
+    position: absolute;
+    top: -9999;
+    left: -9999;
+  }
+  #pendingHouseholdAddress tr:nth-child(odd) {
+    background: $grey1;
+  }
+  #pendingHouseholdAddress td {
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    height: 45px;
+    position: relative;
+    padding-left: 50%;
+    font-size: 0.85em;
+  }
+  #pendingHouseholdAddress td:before {
+    position: absolute;
+    left: 20px;
+    font-size: 1.1em;
+    font-weight: 600;
+  }
+  #pendingHouseholdAddress td:nth-of-type(1):before {
+    content: "Update";
+  }
+  #pendingHouseholdAddress td:nth-of-type(2):before {
+    content: "Address Line 1";
+  }
+  #pendingHouseholdAddress td:nth-of-type(3):before {
+    content: "Address Line 2";
+  }
+  #pendingHouseholdAddress td:nth-of-type(4):before {
+    content: "City";
+  }
+  #pendingHouseholdAddress td:nth-of-type(5):before {
+    content: "State";
+  }
+  #pendingHouseholdAddress td:nth-of-type(6):before {
+    content: "Zip";
+  }
+   //end of PENDING table
+
+} // end of media query
+
+
+
+

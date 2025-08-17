@@ -1,0 +1,239 @@
+@import "../global/Colors";
+@import "./globalMixins";
+
+* {
+  font-family: "Montserrat", sans-serif !important;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  border: 0;
+}
+.hidden {
+  display: none;
+}
+.not-hidden {
+  display: flex;
+  justify-content: center;
+}
+
+.anchor {
+  color: $dk-blue;
+}
+.anchor-large {
+  color: $dk-blue;
+  font-weight: 600;
+}
+.anchor-large-black {
+  color: #000000;
+  font-weight: 600;
+}
+.checkbox {
+  width: 30px;
+}
+.dialogue-bold {
+  @include dialogueBold();
+}
+.date-of-birth-input {
+  @include borderRadius();
+  font-weight: 300;
+  width: 70%;
+}
+.faded {
+  opacity: 50%;
+}
+.submit-button-color {
+  @include shadow();
+  background: $information;
+  color: white;
+  width: 200px;
+  &:hover {
+    background: $information-hover;
+  }
+  &:focus {
+    outline: 1px solid transparent;
+  }
+}
+
+.input-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.input {
+  @include input();
+}
+.optional-message-container {
+  margin: -17px;
+  padding: 10px;
+  @include infoRounded(15px);
+}
+.optional-message-container-table {
+  margin: -17px;
+  padding: 10px;
+  @include infoSquare();
+}
+.phone-input-width {
+  width: 31%;
+}
+.name-input-width {
+  width: 31%;
+}
+.hidden-label {
+  color: black;
+}
+.no-bullet {
+  list-style-type: none;
+  li {
+    padding-top: 10px;
+  }
+}
+.military-dates-container {
+  display: flex;
+
+  .military-dates {
+    width: 300px;
+  }
+  #startDate {
+    @include widthControl(240px);
+  }
+  #endDate {
+    @include widthControl(240px)
+  }
+}
+.military-dropdown-container {
+  display: flex;
+  width: 100%;
+
+  .military-status {
+
+    width: 240px;
+  }
+  .branch {
+    margin-left: 60px;
+    width: 240px;
+    margin-top:-9px;
+  }
+}
+
+.select-menu-container {
+  display: flex;
+  justify-content: space-between;
+}
+.select-menu-container2 {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+}
+.select-menu {
+  background: white;
+  border-radius: 5px;
+  font-weight: 400;
+  height: 29px;
+  width: 100%
+}
+.select-menu-width {
+  width: 48%;
+}
+.select-menu-width2 {
+  width: 66%;
+}
+.select-menu-width3 {
+  width: 31%;
+  margin-right: 25px;
+}
+.info-font-link {
+  color: black;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.highlighted {
+  background-color: $highlight;
+}
+.signature-container {
+  input[type=checkbox] {
+    margin-right: 20px;
+    transform: scale(1.5);
+  }
+  .signature-inputs {
+    display: flex;
+    justify-content: space-between;
+  }
+  .signature-completion-container {
+    display: flex;
+    flex-direction: row;
+  }
+  .signature-completion-text {
+    margin-top: 18px;
+    font-weight: 600;
+  }
+}
+
+//////////////////////////////////////////////////////////////////////////
+// media queries
+//////////////////////////////////////////////////////////////////////////
+@media only screen and (max-width: 900px) {
+  .input-container-mobile {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+  }
+  .select-menu-mobile {
+    width: 100%;
+  }
+  .select-menu-width {
+    width: 100%;
+  }
+  .select-menu-width2 {
+    width: 100%;
+  }
+  .select-menu-width3 {
+    width: 100%;
+  }
+  .phone-input-width {
+    width: 100%;
+  }
+  .name-input-width {
+    width: 100%;
+  }
+  .email-input-width-mobile {
+    width: 100%;
+  }
+  .signature-inputs {
+    flex-direction: column;
+  }
+}
+
+@media only screen and (max-width: 414px) {
+  .select-menu-mobile-container {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 375px) {
+  .select-menu-mobile-container {
+    width: 100%;
+  }
+}
+//////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////
+
+
+
+.optional-message-container-table {
+  margin: -17px;
+  padding: 10px;
+  @include infoSquare();
+}
+.info-font {
+  font-weight: 500;
+}

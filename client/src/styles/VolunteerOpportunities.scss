@@ -1,0 +1,46 @@
+@import "global/Colors";
+@import "global/globalMixins";
+
+.parentInfo-container2 {
+  display: flex;
+
+  .parentInfo-DL-container {
+    width: 31%;
+    margin-right: 40px;
+  }
+  .parentInfo-gender-container {
+    display: flex;
+    flex-direction: column;
+    padding-top: 5px;
+    width: 100%;
+    div.check {
+      display: inline;
+      justify-content: center;
+      width: 200px;
+      font-weight: 600;
+      color: #19608f;
+      transition:0.34s ease;
+    }
+  }
+}
+
+@media only screen and (max-width: 650px) {
+  .signature-inputs {
+    //border: 2px solid red;
+    margin-bottom: -20px;
+  }
+  .parentInfo-container2 {
+    //border: 4px solid green;
+    display: block;
+    margin-top: -40px;
+
+    .parentInfo-DL-container {
+      //border: 2px solid red;
+      width: 100%;
+    }
+    .parentInfo-gender-container {
+      padding-left: -80px;
+    }
+  }
+
+}

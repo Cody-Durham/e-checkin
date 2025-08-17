@@ -1,0 +1,73 @@
+@import "./global/Colors";
+@import "./global/globalMixins";
+
+.dialog-title-bar {
+  background: $grey2;
+  button:focus {
+    outline: 1px solid transparent;
+  }
+}
+.dialog-title-bar-content {
+  margin: -8px 0 -8px -10px;
+  button:focus {
+    outline: 1px solid transparent;
+  }
+}
+.dialog-close-button {
+  button:focus {
+    outline: 1px solid transparent;
+  }
+}
+.dialog-content-name {
+  margin: 10px 0 0 0;
+  font-size: 1.2em;
+  color: $information;
+  padding: 0;
+}
+.dialog-danger {
+  background: $white;
+  color: red;
+}
+.dialog-content-description{
+  color: $information;
+}
+.paper-radius {
+  border-radius: 15px;
+  width: 50%;
+}
+
+.dialog-button-container {
+  margin-top: 30px;
+  height: 50px;
+  width: 100%;
+
+  .submit-button-color {
+    @include shadow();
+    background: $information;
+    color: white;
+    position: absolute;
+    left: 10px; // pushes "submit" button in dialogDraggables to the left side
+
+    &:hover {
+      background: $information-hover;
+    }
+    &:focus {
+      outline: 1px solid transparent;
+    }
+  }
+}
+
+//////////////////////////
+// media queries
+//////////////////////////
+@media only screen and (max-width: 810px) {
+  .paper-radius {
+    width: 70%;
+  }
+  .submit-button-color {
+    position: absolute;
+    &:focus {
+      outline: 1px solid transparent;
+    }
+  }
+}

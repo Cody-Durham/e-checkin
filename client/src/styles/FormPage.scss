@@ -1,0 +1,9 @@
+@import "./global/Colors";
+
+.form-page-container {
+    border-radius: 15px;
+    background: $grey2;
+    display: flex;
+    flex-direction: column;
+    margin: 0 -10px -10px -10px;
+}

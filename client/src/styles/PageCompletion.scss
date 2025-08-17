@@ -1,0 +1,34 @@
+@import "./global/Colors.scss";
+
+.checkbox-background {
+    width: 17px;
+    height: 17px;
+    background: white;
+}
+
+.checkbox-icon {
+    position: absolute;
+}
+.page-completion-text {
+    display: flex;
+    font-weight: 600;
+    position: relative;
+    bottom: 29px;
+    left: 30px;
+}
+
+.disabled-completion {
+    cursor: not-allowed !important;
+    opacity: 0.5;
+}
+
+////////////////////////////////
+// media queries
+////////////////////////////////
+@media only screen and (max-width: 650px) {
+    .page-completion-text {
+        // width: 85%;
+        font-weight: 700;
+        font-size: 0.9em;
+    }
+}

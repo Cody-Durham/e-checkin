@@ -1,0 +1,32 @@
+/////////////////////////////////////////////////////////////////
+// Master color variable sheet for DCSD echeckin Parent//
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+* {
+    font-family: "Montserrat", sans-serif !important;
+}
+
+$shadow: #525151;
+$dk-blue: #19608f;
+$error: #ce3525;
+$error-dk: #aa3333;
+$error-hover: #cf463f;
+$finished: #39b54a;
+$finished: #288434;
+$grey1: #d1d3d4;
+$grey2: #a7a9ac;
+$grey3: #808080;
+$grey4: #666666;
+$highlight: #f7fa27;
+$information: #1f7fa2;
+$information-hover: #3abeee;
+$important: #FEBF31;
+$lt-blue: #7db7cc;
+$breadcrumb: #bedbe5;
+$text: #414042;
+$white: #ededed;
+$hover-white: #e9cfcf;

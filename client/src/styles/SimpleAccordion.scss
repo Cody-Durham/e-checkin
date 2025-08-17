@@ -1,0 +1,73 @@
+@import "global/Colors";
+
+.row-reverse {
+    flex-direction: row-reverse;
+}
+
+.accordion-bar {
+    background: $grey1;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+
+    .accordion-bar-heading {
+        width: 100%;
+
+        .label-container {
+            height: 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .accordion-bar-left-label {
+            margin: 0 0 0 15px;
+            font-weight: 700;
+            font-size: 1.1em;
+        }
+        .accordion-bar-right-label p {
+            text-align: right;
+            margin: 0 15px 0 15px;
+        }
+    }
+    div:focus {
+        outline: 1px solid transparent;
+    }
+}
+.accordion-bar-icon {
+    margin-top: 50px;
+}
+.accordion-bar-background {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background: $grey1;
+    margin-top: -20px;
+}
+
+.accordion-bar-bottom-radius {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+///////////////////////////////////////////
+// if blockDTO.status === "COMPLETED"
+///////////////////////////////////////////
+.finished {
+    background: $finished;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    .completed {
+        color: white;
+    }
+}
+
+///////////////////////////////////////////
+// Media Queries
+///////////////////////////////////////////
+@media only screen and (max-width: 500px) {
+    .accordion-bar-left-label {
+        font-size: 0.9em;
+    }
+
+    .accordion-bar-right-label p {
+        font-size: 0.8em;
+    }
+}

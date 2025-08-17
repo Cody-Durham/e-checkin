@@ -1,0 +1,24 @@
+@import "./global/Colors";
+@import "./global/globalMixins";
+
+.guardian-container {
+  //border: 2px solid red;
+  // margin: 0 auto;
+  max-width: 1380px;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+
+  .content-container {
+    //border: 5px solid aqua;
+    width: 1200px;
+    margin: 0 auto;
+
+  }
+  .message-container {
+    padding: 15px;
+    display: flex;
+    background: $grey1;
+    @include borderRadius();
+  }
+}

@@ -1,0 +1,8 @@
+@import "./global/Colors";
+@import "./global/globalMixins";
+
+.input {
+  .hidden-label {
+    @include hiddenLabel();
+  }
+}

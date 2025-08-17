@@ -1,0 +1,39 @@
+@import "./global/Colors";
+@import "./global/globalMixins";
+
+.loading-message-container {
+  // border: 2px solid red;
+  display: flex;
+  justify-content: center;
+  // align-items: center;
+  height: 100%;
+  z-index: 999;
+  width: 100%;
+  position: absolute;
+  top: 204px;
+  margin: auto;
+  background-color: white;
+
+  .text-container {
+    @include borderRadius(15px);
+    // border: 2px solid blue;
+    background: $grey1;
+    //width: 50%;
+    height: 200px;
+    min-height: 180px;
+    max-height: 500px;
+    // padding: 40px;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+
+    .loading-message {
+      // border: 2px solid aqua;
+      display: flex;
+      align-items: center;
+      font-size: 1.5em;
+      text-align: center;
+      width: 70%;
+    }
+  }
+}

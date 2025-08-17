@@ -1,0 +1,29 @@
+@import "./global/Colors.scss";
+
+/* address tables */
+.address-table {
+    width: 100%;
+
+    thead {
+        background-color: $grey2;
+
+        th {
+            border: 1px solid $grey3;
+            padding: 4px;
+            text-align: center;
+        }
+    }
+
+    tbody {
+        td {
+            border: 1px solid $grey3;
+            padding: 2px;
+            a {
+                color: blue;
+            }
+            button:focus{
+                outline: 1px solid transparent;
+            }
+        }
+    }
+}

@@ -1,0 +1,25 @@
+@import "./global/Colors";
+.gutter {
+    max-width: 1400px;
+    padding: 20px 9px 20px 9px;
+    margin: 0 auto;
+}
+
+.empty-form-page {
+    margin: 0 auto;
+    max-width: 1400px;
+}
+.translation-container {
+    .experimental-text {
+        position: absolute;
+        top: 140px;
+        right: 30px;
+        font-size: 0.7rem;
+    }
+}
+.translation-buttons-container {
+    margin: 10px auto -50px;
+    width: 98%;
+    display: flex;
+    justify-content: flex-end;
+}

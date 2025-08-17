@@ -1,0 +1,35 @@
+@import "../styles/global/Colors";
+@import "../styles/global/globalMixins";
+
+.yellow-button-container {
+  // border: 2px solid red;
+  position:relative;
+  //margin: 0 auto;
+  // margin-bottom: 2em;
+  display: flex;
+  justify-content: flex-end;
+  //width: 90%;
+
+  .yellow-button {
+    @include borderRadius(5px);
+    @include shadow();
+    border: none;
+    background: $important;
+    width: 300px;
+    // height: 30px;
+    transition: 0.1s ease;
+    //margin: 10px;
+    position: absolute;
+    bottom: 24px;
+    margin-right: 10px;
+
+    &:hover {
+      transform: scale(1.015);
+      background: $information-hover;
+      color: white;
+    }
+    &:active {
+      color: $grey1
+    }
+  } // end of action button
+}

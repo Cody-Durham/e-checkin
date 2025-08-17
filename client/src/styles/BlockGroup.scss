@@ -1,0 +1,36 @@
+@import "./global/Colors";
+
+.blockGroup-container {
+    max-width: 1400px;
+    display: flex;
+    flex-direction: column;
+
+    .blocks {
+        display: flex;
+        margin: 0 auto;
+        flex-wrap: wrap;
+        margin-top: 2.5%;
+    }
+}
+
+//////////////////////////////////////////////////////////
+// media queries
+//////////////////////////////////////////////////////////
+
+@media only screen and (max-width: 1260px) {
+    // this will show the individual blocks as a "colum" and center that colum in the middle of the screen
+    .blocks {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media only screen and (max-width: 505px) {
+    // this will show the individual blocks as a "colum" and center that colum in the middle of the screen
+    .blocks {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

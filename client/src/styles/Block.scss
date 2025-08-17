@@ -1,0 +1,135 @@
+@import "./global/Colors";
+
+.block-container {
+    border: 1px solid $grey3;
+    border-radius: 8px;
+    width: 290px;
+    height: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    box-shadow: 0 5px 7px $shadow;
+
+    .block-content-container {
+        border-top-right-radius: 12px;
+        border-top-left-radius: 12px;
+        width: 287px;
+        height: 250px;
+        padding: 10px 5px 0 5px;
+    }
+
+    .block-forms {
+        display: flex;
+        flex-direction: column;
+
+        height: 100%;
+        & p {
+            min-height: 20px;
+            border-radius: 15px;
+            background: $grey1;
+            padding: 5px 15px;
+            font-size: 0.75em;
+            font-weight: 600;
+            width: 270px;
+            margin: 0 auto;
+            margin-bottom: 10px;
+        }
+    } // end of .block forms (individual grey list elements
+   
+    button {
+        border-radius: 5px;
+        width: 100px;
+        border: none;
+        border: 1px solid $grey3;
+        margin-bottom: 15px;
+        background: white;
+        color: $grey3;
+        color: $grey4;
+        font-weight: 600;
+        height: 35px;
+    }
+} // end of .block container
+
+.complete-border {
+    display: flex;
+    justify-content: space-between;
+}
+
+#complete-background {
+    font-weight: 700;
+}
+
+.enter-button {
+    &:hover {
+        background: $information;
+        color: white;
+        border: none !important;
+    }
+}
+
+.accordion-container {
+    left: 3%;
+    position: absolute;
+    padding-bottom: 50px;
+    top: 700px;
+    width: 93%;
+}
+.block-container-enter {
+    .enter-block {   
+        &:hover {
+            background: $information;
+            color: white;
+        }
+    }
+}
+
+///////////////////////////////////////////////////////////////////////////
+// media queries
+///////////////////////////////////////////////////////////////////////////
+
+@media only screen and (max-width: 550px) {
+    .block-container {
+        width: 90%;
+        & .block-forms p {
+            width: 100%;
+        }
+    }
+}
+@media only screen and (max-width: 1242px) {
+    .accordion-container {
+        left: 3%;
+        position: absolute;
+        width: 90%;
+    } // end of block container
+    .four {
+        top: 1000px;
+    }
+} // end of media query (490px)
+
+@media only screen and (max-width: 936px) {
+    .three {
+        top: 1000px;
+    }
+}
+
+@media only screen and (max-width: 629px) {
+    .two {
+        top: 1000px;
+    }
+}
+
+@media only screen and (max-width: 629px) {
+    .three {
+        top: 1300px;
+    }
+}
+
+@media only screen and (max-width: 629px) {
+    .four {
+        top: 1600px;
+    }
+}

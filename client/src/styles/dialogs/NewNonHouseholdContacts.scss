@@ -1,0 +1,22 @@
+@import "../global/Colors";
+@import "../global/globalMixins";
+
+//////////////////////////////////////////////////////
+// name input container
+.name-input-container {
+  //border: 5px solid greenyellow;
+  display: flex;
+  justify-content: space-between;
+}
+
+//////////////////////////////////////////////////////
+// select menu container
+.select-menu-container {
+  //border: 1px solid red;
+  //background: #7db7cc;
+  //width: 99%;
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+

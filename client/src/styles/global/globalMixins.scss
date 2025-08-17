@@ -1,0 +1,31 @@
+@import "./Colors.scss";
+
+@mixin borderRadius($radius: 5px) {
+    border-radius: $radius;
+}
+@mixin dialogueBold() {
+    font-weight: 600;
+    font-size: .9em;
+}
+@mixin hiddenLabel () {
+    color: $grey3;
+    font-weight: 200;
+}
+
+@mixin input() {
+    border-radius: 5px;
+    font-weight: 400;
+    width: 100%;
+}
+@mixin infoRounded($radius) {
+    border-bottom-left-radius: $radius;
+    border-bottom-right-radius: $radius;
+}
+@mixin infoSquare() {
+}
+@mixin shadow() {
+    box-shadow: 0.1rem 0.2rem 0.3rem 0 $shadow;
+}
+@mixin widthControl($width) {
+    width: $width
+}
